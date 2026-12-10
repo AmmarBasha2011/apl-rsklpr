@@ -1,20 +1,20 @@
 {
-  "name": "rsklpr",
-  "package": "rsklpr",
-  "version": "1.0.0",
-  "title": "مكتبة rsklpr للغة APL",
-  "description": "مكتبة rsklpr للغة APL. كلمات عربية للغة APL تلف حزمة rsklpr.",
-  "entry": "rsklpr_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rsklpr"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rsklpr"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rsklpr"
+ "name": "rsklpr",
+ "package": "rsklpr",
+ "version": "1.0.0",
+ "title": "مكتبة rsklpr للغة APL",
+ "description": "انحدار موضعي متعدد الحدود مقاوم بأسماء عربية: النواة والتنبؤ.",
+ "entry": "rsklpr_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rsklpr"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rsklpr"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rsklpr"
 }
